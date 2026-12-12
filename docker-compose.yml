@@ -1,0 +1,12 @@
+services:
+  support-assistant:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: aerobrew-support-assistant
+    ports:
+      - "8501:8501"
+    env_file:
+      - path: .env
+        required: false
+    restart: unless-stopped

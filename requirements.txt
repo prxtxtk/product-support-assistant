@@ -1,0 +1,6 @@
+streamlit>=1.39.0,<2.0
+langgraph>=0.2.35,<1.0
+pypdf>=5.0.0,<6.0
+python-dotenv>=1.0.1,<2.0
+google-genai>=1.0.0,<2.0
+openai>=1.51.0,<2.0
